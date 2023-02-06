@@ -14,7 +14,9 @@ from api import YandexApi
 
 api = YandexApi(client_token=client_token)
 ```
-### Methods
+### Basic Methods
+#### The following methods allow you to work directly with the Yandex API if necessary
+----
 #### get_smart_home_info()
 ```python
 get_smart_home_info()
@@ -238,6 +240,132 @@ group_id: str
 			"type": "devices.types.{type}"
 		}
 	]
+
+</details> 
+
+#### devices_action()
+
+```python
+devices_action(device_id='', actions=List[Dict])
+```
+
+A method to A method to manage devices.
+
+Input data:
+```python
+device_id: str
+actions: List[Capabilities]
+```
+You can use ready-made Capabilities objects or pass your capability to parameter with [following structure](https://yandex.ru/dev/dialogs/smart-home/doc/concepts/capability-types.html).
+
+
+<details><summary>Return following JSON</summary>
+
+     "status": "ok",
+    "request_id": String,
+    "devic "status": "ok",
+    "request_id": String,
+    "devices": [{
+      "id": String,
+      "capabilities": [{
+         "type": "devices.capabilities.{capability}",
+         "state": {
+            "instance": String,
+            "action_result": {
+               "status": String;
+            }
+         }
+      }]
+   }]es": [{
+      "id": String,
+      "capabilities": [{
+         "type": "devices.capabilities.{capability}",
+         "state": {
+            "instance": String,
+            "action_result": {
+               "status": String;
+            }
+         }
+      }]
+   }]
+
+</details> 
+
+#### delete_device()
+
+```python
+delete_device(device_id='')
+```
+
+A method to A method to delete devices.
+
+Input data:
+```python
+device_id: str
+```
+
+
+<details><summary>Return following JSON</summary>
+
+    "request_id": String,
+    "status": "ok"
+
+</details> 
+
+
+#### group_action()
+
+```python
+group_action(group_id='')
+```
+
+Managing device group capabilities
+
+Input data:
+```python
+group_id: str
+data: dict
+
+data format:
+
+    "actions": [
+        {
+            "type": "devices.capabilities.{capability}",
+            "state": {}
+        }
+    ]
+
+
+```
+<details><summary>Return following JSON</summary>
+
+    "status": "ok",
+    "request_id": String,
+    "devices": [{
+      "id": String,
+      "capabilities": [{
+        "type": String,
+        "state": {
+          "instance": String,
+          "action_result": {
+            "status": String
+          }
+        }
+      }]
+    },
+    {
+      "id": String,
+      "capabilities": [{
+        "type": String,
+        "state": {
+          "instance": String,
+          "action_result": {
+            "status": String
+          }
+        }
+      }]
+    }
+  ]
 
 </details> 
 
