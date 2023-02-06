@@ -369,7 +369,23 @@ data format:
 
 </details> 
 
+#### scenario_action()
 
+```python
+scenario_action(scenario_id='')
+```
+
+Execute scenario
+
+Input data:
+```python
+scenario_id: str
+
+```
 
 <details><summary>Return following JSON</summary>
+
+    "request_id": String,
+    "status": "ok"
+
 </details> 
