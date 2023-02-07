@@ -17,3 +17,8 @@ with the API
 
   ```sh
   git clone https://github.com/C15HOT/yandex_smart_home_api
+
+
+### Usage
+
+Use class [YandexApi](https://github.com/C15HOT/yandex_smart_home_api/wiki/YandexApi-class-description) to manage smart devices 
