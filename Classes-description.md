@@ -389,3 +389,160 @@ scenario_id: str
     "status": "ok"
 
 </details> 
+
+### Device methods
+
+###### You can create device instances by specifying a device ID. This way you will get access to the methods available for this device.
+
+The following devices are currently supported:
+* Purifer
+* Vacuum cleaner
+* Light
+* TVOC sensor
+
+###### Devices not supported in the current version of the library can be managed using the Basic methods described above
+----
+
+#### Basic device methods
+###### These methods are common to all device types
+
+##### set_id()
+
+```python
+my_purifer = api.purifer.set_id(device_id='')
+my_light = api.light.set_id(device_id='')
+my_vacuum_cleaner= api.vacuum_cleaner.set_id(device_id='')
+my_tvoc= api.tvoc.set_id(device_id='')
+```
+A method to set device id in device instance
+
+Input data:
+```python
+device_id: str
+```
+
+##### info()
+
+```python
+my_purifer.info()
+```
+A method to get info about device
+
+
+<details><summary>Return following JSON</summary>
+
+    "status": "ok",
+	"request_id": String,
+	"id": String,
+	"name": String,
+	"aliases": [String],
+	"type": "devices.types.{type}",
+	"state": String,
+	"groups": [String],
+	"room": String,
+	"external_id": String,
+	"skill_id": String,
+	"capabilities": [{
+			"retrievable": Boolean,
+			"type": "devices.capabilities.{capability}",
+			"parameters": {},
+			"state": {},
+			"last_updated": Float
+		},
+		{
+			"retrievable": Boolean,
+			"type": "devices.capabilities.{capability}",
+			"parameters": {},
+			"state": {},
+			"last_updated": Float
+		}
+	],
+	"properties": [{
+			"retrievable": Boolean,
+			"type": "devices.properties.{property}",
+			"parameters": {},
+			"state": {},
+			"last_updated": Float
+        },
+        {
+			"retrievable": Boolean,
+			"type": "devices.properties.{property}",
+			"parameters": {},
+			"state": {},
+			"last_updated": Float
+        }
+    ]
+</details> 
+
+
+##### get_properties()
+
+```python
+my_purifer.get_properties()
+```
+A method to get device properties
+
+<details><summary>Return following JSON</summary>
+
+                        "properties": [{
+			"retrievable": Boolean,
+			"type": "devices.properties.{property}",
+			"parameters": {},
+			"state": {},
+			"last_updated": Float
+                          },
+                         {
+			"retrievable": Boolean,
+			"type": "devices.properties.{property}",
+			"parameters": {},
+			"state": {},
+			"last_updated": Float
+                         }
+                          ]
+</details> 
+
+
+##### get_capabitilies()
+
+```python
+my_purifer.get_capabitilies()
+```
+A method to get device capabitilies
+
+<details><summary>Return following JSON</summary>
+
+                    "capabilities": [{
+			"retrievable": Boolean,
+			"type": "devices.capabilities.{capability}",
+			"parameters": {},
+			"state": {},
+			"last_updated": Float
+		        },
+		        {
+			"retrievable": Boolean,
+			"type": "devices.capabilities.{capability}",
+			"parameters": {},
+			"state": {},
+			"last_updated": Float
+		         }
+	                 ]
+</details> 
+
+#### Device methods
+###### These methods are device-specific
+
+##### 
+
+<details><summary>Return following JSON</summary>
+
+</details> 
+
+<details><summary>Return following JSON</summary>
+
+</details> 
+
+<details><summary>Return following JSON</summary>
+
+</details> 
+
+
