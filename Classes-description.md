@@ -15,8 +15,7 @@ from api import YandexApi
 api = YandexApi(client_token=client_token)
 ```
 ### Basic Methods
-----
-The following methods allow you to work directly with the Yandex API if necessary
+###### The following methods allow you to work directly with the Yandex API if necessary
 ----
 #### get_smart_home_info()
 ```python
