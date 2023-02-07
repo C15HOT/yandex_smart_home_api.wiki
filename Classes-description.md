@@ -528,7 +528,7 @@ A method to get device capabitilies
 	                 ]
 </details> 
 
-#### Device methods
+#### Device-specific methods
 ###### These methods are device-specific
 
 ##### 
