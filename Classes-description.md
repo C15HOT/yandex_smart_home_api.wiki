@@ -531,18 +531,138 @@ A method to get device capabitilies
 #### Device-specific methods
 ###### These methods are device-specific
 
-##### 
+##### on_off()
 
-<details><summary>Return following JSON</summary>
+```python
+my_purifer.on_off(value=True)
+```
 
-</details> 
+Input data:
+```python
+value: bool
+```
+A method to on/off device 
 
-<details><summary>Return following JSON</summary>
 
-</details> 
+Available for:
+* Purifer
+* Vacuum cleaner
+* Light
 
-<details><summary>Return following JSON</summary>
+##### toggle()
 
-</details> 
+```python
+my_vacuum_cleaner.toggle(value=True)
+```
 
+Input data:
+```python
+value: bool
+```
+
+Controls device settings that can only be in one of two states. For example, buttons, toggle switches and similar controls that enable or disable any additional device function.
+
+
+Available for:
+* Vacuum cleaner
+* Light
+
+##### mode()
+
+```python
+my_vacuum_cleaner.mode(value='turbo')
+```
+
+Input data:
+```python
+value: str
+```
+
+Switching of device operation modes
+
+Available for:
+* Vacuum cleaner
+
+##### range()
+
+```python
+my_light.range(value=100)
+```
+
+Input data:
+```python
+value: float
+```
+
+Manage device settings that have a range of
+
+Available for:
+* Light
+
+##### color_setting_hsv()
+
+```python
+my_light.color_setting_hsv(value={'h': 100,
+                                   's': 100,
+                                     'v': 100})
+```
+
+Input data:
+```python
+value: dict
+```
+
+Color management for luminous elements in the device
+
+Available for:
+* Light
+
+
+##### color_setting_rgb()
+
+```python
+my_light.color_setting_rgb(value=14210514)
+```
+
+Input data:
+```python
+value: int
+```
+
+Color management for luminous elements in the device
+
+Available for:
+* Light
+
+##### color_setting_temp()
+
+```python
+my_light.color_setting_temp(value=6500)
+```
+
+Input data:
+```python
+value: int
+```
+
+Color management for luminous elements in the device
+
+Available for:
+* Light
+
+##### color_setting_scene()
+
+```python
+my_light.color_setting_scene(value='party')
+```
+
+Input data:
+```python
+value: str
+```
+
+Color management for luminous elements in the device
+
+Available for:
+* Light
 
