@@ -1,4 +1,4 @@
-# Classes description
+# YandexApi class description
 This section describes the functional modules of the application and the classes (Activity) that they consist of.
 
 ## YandexApi
