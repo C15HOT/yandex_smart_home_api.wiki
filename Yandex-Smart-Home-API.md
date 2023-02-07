@@ -22,3 +22,5 @@ with the API
 ### Usage
 
 Use class [YandexApi](https://github.com/C15HOT/yandex_smart_home_api/wiki/YandexApi-class-description) to manage smart devices 
+
+Use class [YandexSessionAsync or YandexSession](https://github.com/C15HOT/yandex_smart_home_api/wiki/YandexSessionAsync-class-description) to manage smart speakers
